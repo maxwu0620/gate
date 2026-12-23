@@ -66,7 +66,7 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '1'
-          MAX_RESIDENTIAL_PER_COUNTRY: '5'
+          MAX_RESIDENTIAL_PER_COUNTRY: '8'
           MAX_DATACENTER_PER_COUNTRY: '1'
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
