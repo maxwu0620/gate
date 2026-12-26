@@ -737,7 +737,7 @@ def prioritize(nodes: list[Node]) -> list[Node]:
     """按 Ping 升序、Score 降序预排序，让抽样先测质量更好的节点。"""
     return sorted(
         nodes,
-        key=lambda n: (n.ping is None, n.ping or 0, -(n.score or 0), n.host),
+        key=lambda n: (0 if (n.country_code or '').upper() in ('US','CA') else 1, n.ping is None, n.ping or 0, -(n.score or 0), n.host),
     )
 
 
